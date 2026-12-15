@@ -1,0 +1,21 @@
+2026-12-08 14:13:44,638 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.html
+2026-12-08 14:13:48,636 | INFO | Imagens carregadas: 10/11
+2026-12-08 14:13:48,636 | WARNING | 1 imagem(ns) nao carregaram.
+2026-12-08 14:16:36,656 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.html
+2026-12-08 14:16:38,401 | INFO | Imagens carregadas: 10/11
+2026-12-08 14:16:38,403 | WARNING | 1 imagem(ns) nao carregaram.
+2026-12-08 14:17:35,007 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.html
+2026-12-08 14:17:37,554 | INFO | Imagens carregadas: 10/11
+2026-12-08 14:17:37,556 | WARNING | 1 imagem(ns) nao carregaram.
+2026-12-08 14:23:09,423 | INFO | HTMLs encontrados: 26
+2026-12-08 14:23:09,424 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.html
+2026-12-08 14:23:14,486 | INFO | Etapa 1/4: abrindo HTML
+2026-12-08 14:23:15,250 | INFO | Etapa 2/4: aguardando fontes e imagens
+2026-12-08 14:23:15,568 | INFO | Imagens carregadas: 10/11 | quebradas: 1
+2026-12-08 14:23:15,576 | INFO | Etapa 3/4: preparando impressao
+2026-12-08 14:26:09,665 | ERROR | TEMPO LIMITE: Shelf Assai MG - Aprovado GRC Eder +7055,76.html excedeu 180 segundos e foi encerrado. Continuando para o proximo.
+2026-12-08 14:26:09,667 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html
+2026-12-08 14:26:14,242 | INFO | Etapa 1/4: abrindo HTML
+2026-12-08 14:26:14,848 | INFO | Etapa 2/4: aguardando fontes e imagens
+2026-12-08 14:26:15,189 | INFO | Imagens carregadas: 10/10 | quebradas: 0
+2026-12-08 14:26:15,194 | INFO | Etapa 3/4: preparando impressao

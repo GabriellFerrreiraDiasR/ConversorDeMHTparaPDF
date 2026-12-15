@@ -1,0 +1,481 @@
+2026-12-08 13:55:01,229 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 13:55:01,236 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 13:55:02,468 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 13:55:02,470 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 13:55:02,586 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 13:55:02,587 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 13:55:04,644 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 13:55:04,645 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 13:55:05,006 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=0 | ausentes=0
+2026-12-08 13:55:05,010 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 13:55:05,354 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=0 | ausentes=0
+2026-12-08 13:55:05,355 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 13:55:05,853 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 13:55:05,853 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 13:55:06,253 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 13:55:06,254 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 13:55:06,768 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 13:55:06,768 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 13:55:07,254 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 13:55:07,255 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 13:55:07,722 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 13:55:07,722 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 13:55:08,188 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 13:55:08,188 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 13:55:10,287 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 13:55:10,287 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 13:55:10,431 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 13:55:10,431 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 13:55:11,024 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 13:55:11,026 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 13:55:11,435 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 13:55:11,436 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 13:55:12,251 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 13:55:12,251 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 13:55:12,561 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 13:55:12,562 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 13:55:13,036 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 13:55:13,037 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 13:55:13,241 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=0 | ausentes=0
+2026-12-08 13:55:13,242 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 13:55:13,375 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=0 | ausentes=0
+2026-12-08 13:55:13,375 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 13:55:13,927 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 13:55:13,928 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 13:55:14,338 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 13:55:14,339 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 13:55:14,457 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=0 | ausentes=0
+2026-12-08 13:55:14,458 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 13:55:15,317 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 13:55:15,326 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 13:55:15,621 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 13:55:15,622 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 13:55:15,906 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 13:55:15,906 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=336
+2026-12-08 13:58:11,095 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 13:58:11,099 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 13:58:12,055 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 13:58:12,057 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 13:58:12,182 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 13:58:12,183 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 13:58:13,655 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 13:58:13,657 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 13:58:14,175 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=0 | ausentes=0
+2026-12-08 13:58:14,196 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 13:58:14,664 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=0 | ausentes=0
+2026-12-08 13:58:14,665 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 13:58:15,273 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 13:58:15,275 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 13:58:15,723 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 13:58:15,724 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 13:58:16,270 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 13:58:16,271 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 13:58:16,713 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 13:58:16,714 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 13:58:17,148 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 13:58:17,149 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 13:58:17,541 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 13:58:17,541 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 13:58:19,608 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 13:58:19,609 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 13:58:19,832 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 13:58:19,834 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 13:58:20,817 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 13:58:20,821 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 13:58:21,998 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 13:58:21,999 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 13:58:23,939 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 13:58:23,940 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 13:58:24,565 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 13:58:24,566 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 13:58:25,739 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 13:58:25,739 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 13:58:26,209 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=0 | ausentes=0
+2026-12-08 13:58:26,209 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 13:58:26,479 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=0 | ausentes=0
+2026-12-08 13:58:26,481 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 13:58:27,612 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 13:58:27,616 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 13:58:28,528 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 13:58:28,530 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 13:58:28,770 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=0 | ausentes=0
+2026-12-08 13:58:28,771 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 13:58:29,616 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 13:58:29,618 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 13:58:29,961 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 13:58:29,962 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 13:58:30,311 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 13:58:30,312 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=336
+2026-12-08 14:02:49,299 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 14:02:49,303 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 14:02:50,352 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 14:02:50,353 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 14:02:50,455 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 14:02:50,456 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 14:02:51,530 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 14:02:51,531 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 14:02:51,748 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=0 | ausentes=0
+2026-12-08 14:02:51,748 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 14:02:52,001 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=0 | ausentes=0
+2026-12-08 14:02:52,002 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 14:02:52,442 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:02:52,443 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 14:02:52,944 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:02:52,944 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 14:02:53,435 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:02:53,436 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 14:02:53,854 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:02:53,855 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 14:02:54,236 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:02:54,236 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 14:02:54,653 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:02:54,654 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 14:02:56,130 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 14:02:56,131 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 14:02:56,334 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 14:02:56,334 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 14:02:56,984 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:02:56,990 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 14:02:57,607 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:02:57,608 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 14:02:58,606 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:02:58,607 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 14:02:59,208 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 14:02:59,209 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 14:02:59,802 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:02:59,803 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 14:03:00,065 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=0 | ausentes=0
+2026-12-08 14:03:00,069 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 14:03:00,293 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=0 | ausentes=0
+2026-12-08 14:03:00,294 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 14:03:00,813 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 14:03:00,814 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 14:03:01,145 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:03:01,146 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 14:03:01,243 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=0 | ausentes=0
+2026-12-08 14:03:01,244 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 14:03:01,661 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:03:01,662 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 14:03:02,041 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:03:02,042 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 14:03:02,239 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 14:03:02,240 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=336
+2026-12-08 14:08:53,887 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 14:08:53,891 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 14:08:54,860 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 14:08:54,861 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 14:08:54,948 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 14:08:54,949 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 14:08:56,100 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 14:08:56,102 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 14:08:56,327 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=0 | ausentes=0
+2026-12-08 14:08:56,328 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 14:08:56,766 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=0 | ausentes=0
+2026-12-08 14:08:56,767 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 14:08:57,528 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:08:57,532 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 14:08:57,964 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:08:57,965 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 14:08:58,495 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:08:58,496 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 14:08:58,951 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:08:58,952 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 14:08:59,400 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:08:59,401 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 14:08:59,829 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:08:59,829 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 14:09:01,056 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 14:09:01,057 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 14:09:01,180 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 14:09:01,180 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 14:09:01,634 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:09:01,634 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 14:09:02,109 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:09:02,109 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 14:09:03,178 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:09:03,178 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 14:09:03,871 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 14:09:03,876 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 14:09:04,543 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:09:04,545 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 14:09:04,801 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=0 | ausentes=0
+2026-12-08 14:09:04,802 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 14:09:04,972 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=0 | ausentes=0
+2026-12-08 14:09:04,973 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 14:09:05,568 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 14:09:05,568 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 14:09:05,937 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:09:05,938 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 14:09:06,101 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=0 | ausentes=0
+2026-12-08 14:09:06,108 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 14:09:06,767 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:09:06,768 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 14:09:06,972 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:09:06,972 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 14:09:07,202 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 14:09:07,202 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=336
+2026-12-08 14:09:23,942 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 14:09:23,946 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 14:09:24,851 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 14:09:24,853 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 14:09:24,973 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 14:09:24,974 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 14:09:26,299 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 14:09:26,300 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 14:09:26,554 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=0 | ausentes=0
+2026-12-08 14:09:26,555 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 14:09:26,863 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=0 | ausentes=0
+2026-12-08 14:09:26,864 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 14:09:27,448 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:09:27,449 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 14:09:27,995 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:09:27,995 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 14:09:28,636 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:09:28,637 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 14:09:29,225 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:09:29,226 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 14:09:29,714 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:09:29,714 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 14:09:30,291 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:09:30,292 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 14:09:31,905 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 14:09:31,906 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 14:09:32,017 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=0 | ausentes=0
+2026-12-08 14:09:32,018 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 14:09:32,629 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:09:32,630 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 14:09:33,068 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:09:33,069 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 14:09:33,929 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:09:33,929 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 14:09:34,262 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 14:09:34,263 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 14:09:34,738 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:09:34,739 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 14:09:34,970 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=0 | ausentes=0
+2026-12-08 14:09:34,970 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 14:09:35,109 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=0 | ausentes=0
+2026-12-08 14:09:35,110 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 14:09:35,726 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 14:09:35,727 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 14:09:36,088 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:09:36,088 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 14:09:36,193 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=0 | ausentes=0
+2026-12-08 14:09:36,194 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 14:09:36,585 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:09:36,585 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 14:09:36,773 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:09:36,773 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 14:09:36,997 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 14:09:36,997 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=336
+2026-12-08 14:12:16,870 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 14:12:16,878 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 14:12:18,077 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 14:12:18,078 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 14:12:18,452 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=20 | ausentes=0
+2026-12-08 14:12:18,453 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 14:12:20,017 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 14:12:20,018 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 14:12:21,240 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:12:21,242 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 14:12:22,869 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=34 | ausentes=0
+2026-12-08 14:12:22,870 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 14:12:23,597 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:12:23,601 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 14:12:24,790 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:12:24,806 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 14:12:26,036 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:12:26,041 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 14:12:26,771 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:12:26,772 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 14:12:27,359 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:12:27,363 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 14:12:28,054 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:12:28,054 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 14:12:30,449 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 14:12:30,452 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 14:12:31,217 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=24 | ausentes=0
+2026-12-08 14:12:31,218 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 14:12:32,022 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:12:32,022 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 14:12:32,525 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:12:32,525 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 14:12:33,294 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:12:33,295 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 14:12:33,603 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 14:12:33,604 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 14:12:34,044 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:12:34,044 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 14:12:34,845 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=18 | ausentes=0
+2026-12-08 14:12:34,846 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 14:12:35,391 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=26 | ausentes=0
+2026-12-08 14:12:35,392 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 14:12:35,890 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 14:12:35,891 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 14:12:36,240 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:12:36,240 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 14:12:36,568 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=8 | ausentes=0
+2026-12-08 14:12:36,569 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 14:12:36,937 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:12:36,937 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 14:12:37,126 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:12:37,127 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 14:12:37,355 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 14:12:37,355 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=496
+2026-12-08 14:29:36,243 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 14:29:36,250 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 14:29:37,270 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 14:29:37,271 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 14:29:37,626 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=20 | ausentes=0
+2026-12-08 14:29:37,626 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 14:29:38,785 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 14:29:38,786 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 14:29:39,678 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:29:39,679 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 14:29:41,299 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=34 | ausentes=0
+2026-12-08 14:29:41,299 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 14:29:41,823 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:29:41,824 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 14:29:42,209 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:29:42,209 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 14:29:42,731 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:29:42,732 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 14:29:43,316 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:29:43,318 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 14:29:43,806 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:29:43,806 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 14:29:44,270 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:29:44,270 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 14:29:45,606 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 14:29:45,606 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 14:29:45,956 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=24 | ausentes=0
+2026-12-08 14:29:45,956 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 14:29:46,715 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:29:46,716 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 14:29:47,273 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:29:47,273 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 14:29:48,324 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:29:48,324 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 14:29:48,799 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 14:29:48,800 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 14:29:49,537 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:29:49,538 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 14:29:50,564 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=18 | ausentes=0
+2026-12-08 14:29:50,565 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 14:29:51,262 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=26 | ausentes=0
+2026-12-08 14:29:51,262 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 14:29:52,030 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 14:29:52,031 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 14:29:52,668 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:29:52,670 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 14:29:53,124 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=8 | ausentes=0
+2026-12-08 14:29:53,125 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 14:29:53,878 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:29:53,880 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 14:29:54,286 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:29:54,288 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 14:29:54,695 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 14:29:54,696 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=496
+2026-12-08 14:30:37,741 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 14:30:37,765 | INFO | [1/26] Shelf Assai MG - Aprovado GRC Eder +7055,76.mht
+2026-12-08 14:30:39,224 | INFO | OK: Shelf Assai MG - Aprovado GRC Eder +7055,76.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-08 14:30:39,225 | INFO | [2/26] Shelf Assai PA - Aprovado GRC Alexandre +5669,65.mht
+2026-12-08 14:30:39,773 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +5669,65.html | recursos=11 | incorporados=20 | ausentes=0
+2026-12-08 14:30:39,774 | INFO | [3/26] Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.mht
+2026-12-08 14:30:41,683 | INFO | OK: Shelf Atacadao CE - Aprovado GRC Alexandre +60097,40.html | recursos=17 | incorporados=32 | ausentes=0
+2026-12-08 14:30:41,684 | INFO | [4/26] Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.mht
+2026-12-08 14:30:42,977 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +17624,59.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:30:42,979 | INFO | [5/26] Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.mht
+2026-12-08 14:30:44,806 | INFO | OK: Shelf Atacadao PA - Aprovado GRC Alexandre +26125,96.html | recursos=14 | incorporados=34 | ausentes=0
+2026-12-08 14:30:44,806 | INFO | [6/26] Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.mht
+2026-12-08 14:30:45,544 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +3915,32.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:30:45,545 | INFO | [7/26] Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.mht
+2026-12-08 14:30:46,046 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +54541,67.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:30:46,046 | INFO | [8/26] Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.mht
+2026-12-08 14:30:46,686 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz +8835,31.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:30:46,687 | INFO | [9/26] Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.mht
+2026-12-08 14:30:47,295 | INFO | OK: Shelf Atacadao RS - Aprovado GRC Luiz+8.83531.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:30:47,296 | INFO | [10/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.mht
+2026-12-08 14:30:47,971 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15.439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:30:47,973 | INFO | [11/26] Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.mht
+2026-12-08 14:30:48,612 | INFO | OK: Shelf Bavaresco PR - Aprovado GRC Luiz +15439,49.html | recursos=11 | incorporados=16 | ausentes=0
+2026-12-08 14:30:48,613 | INFO | [12/26] Shelf Carrefour DF - Aprovado GRC Zanoni.mht
+2026-12-08 14:30:50,479 | INFO | OK: Shelf Carrefour DF - Aprovado GRC Zanoni.html | recursos=15 | incorporados=24 | ausentes=0
+2026-12-08 14:30:50,480 | INFO | [13/26] Shelf Colina PA - Aprovado GRC Alexandre.mht
+2026-12-08 14:30:50,974 | INFO | OK: Shelf Colina PA - Aprovado GRC Alexandre.html | recursos=11 | incorporados=24 | ausentes=0
+2026-12-08 14:30:50,976 | INFO | [14/26] Shelf Condor PR - Aprovado GRC Luiz +1945,66.mht
+2026-12-08 14:30:51,557 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +1945,66.html | recursos=9 | incorporados=12 | ausentes=0
+2026-12-08 14:30:51,557 | INFO | [15/26] Shelf Condor PR - Aprovado GRC Luiz +31241,90.mht
+2026-12-08 14:30:52,011 | INFO | OK: Shelf Condor PR - Aprovado GRC Luiz +31241,90.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:30:52,011 | INFO | [16/26] Shelf FestVal PR - Aprovado GRC Luiz +19206,36.mht
+2026-12-08 14:30:53,187 | INFO | OK: Shelf FestVal PR - Aprovado GRC Luiz +19206,36.html | recursos=18 | incorporados=30 | ausentes=0
+2026-12-08 14:30:53,187 | INFO | [17/26] Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.mht
+2026-12-08 14:30:53,597 | INFO | OK: Shelf FortAtacadista RS - Aprovado GRC Luiz +15573,86.html | recursos=14 | incorporados=24 | ausentes=0
+2026-12-08 14:30:53,599 | INFO | [18/26] Shelf Imec RS - Aprovado GRC Luiz +12698,58.mht
+2026-12-08 14:30:54,465 | INFO | OK: Shelf Imec RS - Aprovado GRC Luiz +12698,58.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:30:54,466 | INFO | [19/26] Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.mht
+2026-12-08 14:30:56,058 | INFO | OK: Shelf Ivasko PR - Aprovado GRC Luiz +19603,48.html | recursos=12 | incorporados=18 | ausentes=0
+2026-12-08 14:30:56,059 | INFO | [20/26] Shelf Lider PA - Aprovado GRC Alexandre +740,44.mht
+2026-12-08 14:30:56,866 | INFO | OK: Shelf Lider PA - Aprovado GRC Alexandre +740,44.html | recursos=15 | incorporados=26 | ausentes=0
+2026-12-08 14:30:56,867 | INFO | [21/26] Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.mht
+2026-12-08 14:30:58,085 | INFO | OK: Shelf Mateus PI - Aprovado GRC Alexandre +128267,97.html | recursos=14 | incorporados=22 | ausentes=0
+2026-12-08 14:30:58,087 | INFO | [22/26] Shelf Mig PR - Aprovado GRC Luiz +11461,92.mht
+2026-12-08 14:30:58,804 | INFO | OK: Shelf Mig PR - Aprovado GRC Luiz +11461,92.html | recursos=11 | incorporados=18 | ausentes=0
+2026-12-08 14:30:58,805 | INFO | [23/26] Shelf Passarela RS - Aprovado GRC Luiz +10540,22.mht
+2026-12-08 14:30:59,276 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz +10540,22.html | recursos=7 | incorporados=8 | ausentes=0
+2026-12-08 14:30:59,277 | INFO | [24/26] Shelf Passarela RS - Aprovado GRC Luiz.mht
+2026-12-08 14:30:59,824 | INFO | OK: Shelf Passarela RS - Aprovado GRC Luiz.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-08 14:30:59,825 | INFO | [25/26] Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.mht
+2026-12-08 14:31:00,124 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +921,25.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:31:00,125 | INFO | [26/26] Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.mht
+2026-12-08 14:31:00,459 | INFO | OK: Shelf SaAtacadista DF - Aprovado GRC Luiz +8727,34.html | recursos=8 | incorporados=12 | ausentes=0
+2026-12-08 14:31:00,460 | INFO | Finalizado: criados=26 ignorados=0 erros=0 incorporados=496
+2026-12-08 14:55:29,957 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-08 14:55:29,964 | INFO | [1/4] Shelf DiaADia DF - Aprovado GRC Zanoni +3722,12.mht
+2026-12-08 14:55:30,464 | INFO | OK: Shelf DiaADia DF - Aprovado GRC Zanoni +3722,12.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-08 14:55:30,465 | INFO | [2/4] Shelf DiaADia DF - Aprovado GRC Zanoni +8625,12.mht
+2026-12-08 14:55:30,956 | INFO | OK: Shelf DiaADia DF - Aprovado GRC Zanoni +8625,12.html | recursos=10 | incorporados=22 | ausentes=0
+2026-12-08 14:55:30,956 | INFO | [3/4] Shelf Novembro GRC Junior.mht
+2026-12-08 14:55:31,072 | INFO | OK: Shelf Novembro GRC Junior.html | recursos=5 | incorporados=4 | ausentes=1
+2026-12-08 14:55:31,073 | WARNING | Recurso ausente: https://res.public.onecdn.static.microsoft/assets/fluentui-resources/1.1.0/app-min/assets/item-types/24_1.5x/pdf.png
+2026-12-08 14:55:31,073 | INFO | [4/4] Shelf Novembro GRC Rossi.mht
+2026-12-08 14:55:31,178 | INFO | OK: Shelf Novembro GRC Rossi.html | recursos=6 | incorporados=6 | ausentes=1
+2026-12-08 14:55:31,178 | WARNING | Recurso ausente: https://res.public.onecdn.static.microsoft/assets/fluentui-resources/1.1.0/app-min/assets/item-types/24/pdf.png
+2026-12-08 14:55:31,179 | INFO | Finalizado: criados=4 ignorados=0 erros=0 incorporados=42
+2026-12-09 15:02:34,038 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-09 15:02:34,045 | INFO | [1/1] Shelf RedePeruzzo RS - Aprovado GRC Luiz +1.798,38.mht
+2026-12-09 15:02:35,075 | INFO | OK: Shelf RedePeruzzo RS - Aprovado GRC Luiz +1.798,38.html | recursos=10 | incorporados=14 | ausentes=0
+2026-12-09 15:02:35,077 | INFO | Finalizado: criados=1 ignorados=0 erros=0 incorporados=14
+2026-12-09 15:36:06,638 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-09 15:36:06,641 | INFO | [1/4] Shelf Baklizi RS - Aprovado GRC Luiz.mht
+2026-12-09 15:36:07,088 | INFO | OK: Shelf Baklizi RS - Aprovado GRC Luiz.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-09 15:36:07,089 | INFO | [2/4] Shelf Carrefour RS - Aprovado GRC Luiz.mht
+2026-12-09 15:36:07,354 | INFO | OK: Shelf Carrefour RS - Aprovado GRC Luiz.html | recursos=7 | incorporados=8 | ausentes=0
+2026-12-09 15:36:07,355 | INFO | [3/4] Shelf FortAtacadista SC - Aprovado GRC Luiz.mht
+2026-12-09 15:36:07,633 | INFO | OK: Shelf FortAtacadista SC - Aprovado GRC Luiz.html | recursos=8 | incorporados=10 | ausentes=0
+2026-12-09 15:36:07,633 | INFO | [4/4] Shelf Sam's RS - Aprovado GRC Luiz.mht
+2026-12-09 15:36:09,506 | INFO | OK: Shelf Sam's RS - Aprovado GRC Luiz.html | recursos=19 | incorporados=34 | ausentes=0
+2026-12-09 15:36:09,507 | INFO | Finalizado: criados=4 ignorados=0 erros=0 incorporados=62
+2026-12-10 13:52:57,112 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-10 13:52:57,116 | INFO | [1/3] Shelf Assai DF - Aprovado GRC Zanoni +99861,16.mht
+2026-12-10 13:52:58,005 | INFO | OK: Shelf Assai DF - Aprovado GRC Zanoni +99861,16.html | recursos=13 | incorporados=20 | ausentes=0
+2026-12-10 13:52:58,006 | INFO | [2/3] Shelf Atacadao DF - Aprovado GRC Zanoni +83523,23.mht
+2026-12-10 13:53:00,771 | INFO | OK: Shelf Atacadao DF - Aprovado GRC Zanoni +83523,23.html | recursos=55 | incorporados=56 | ausentes=0
+2026-12-10 13:53:00,772 | INFO | [3/3] Shelf FortAtacadista MS - Aprovado GRC Zanoni +119394,77.mht
+2026-12-10 13:53:02,200 | INFO | OK: Shelf FortAtacadista MS - Aprovado GRC Zanoni +119394,77.html | recursos=17 | incorporados=28 | ausentes=1
+2026-12-10 13:53:02,201 | WARNING | Recurso ausente: https://res.public.onecdn.static.microsoft/assets/fluentui-resources/1.1.0/app-min/assets/item-types/24_1.5x/xlsx.png
+2026-12-10 13:53:02,202 | INFO | Finalizado: criados=3 ignorados=0 erros=0 incorporados=104
+2026-12-11 13:28:44,329 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-11 13:28:44,336 | INFO | [1/1] Shelf RedeX SP - Aprovado GRC Junior +33365,44.mht
+2026-12-11 13:28:45,762 | INFO | OK: Shelf RedeX SP - Aprovado GRC Junior +33365,44.html | recursos=15 | incorporados=26 | ausentes=0
+2026-12-11 13:28:45,771 | INFO | Finalizado: criados=1 ignorados=0 erros=0 incorporados=26
+2026-12-14 13:16:24,949 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-14 13:16:24,955 | INFO | [1/2] Shelf Assai PA - Aprovado GRC Alexandre +21547,84.mht
+2026-12-14 13:16:26,986 | INFO | OK: Shelf Assai PA - Aprovado GRC Alexandre +21547,84.html | recursos=12 | incorporados=28 | ausentes=0
+2026-12-14 13:16:26,990 | INFO | [2/2] Shelf Mateus PA - Aprovado GRC Alexandre +43390,37.mht
+2026-12-14 13:16:28,749 | INFO | OK: Shelf Mateus PA - Aprovado GRC Alexandre +43390,37.html | recursos=17 | incorporados=34 | ausentes=0
+2026-12-14 13:16:28,751 | INFO | Finalizado: criados=2 ignorados=0 erros=0 incorporados=62
+2026-12-14 14:36:10,410 | INFO | MHT PARA HTML AUTOCONTIDO COM IMAGENS
+2026-12-14 14:36:10,413 | INFO | [1/1] Shelf Atacadao PI - Aprovado GRC Alexandre +103863,15.mht
+2026-12-14 14:36:11,329 | INFO | OK: Shelf Atacadao PI - Aprovado GRC Alexandre +103863,15.html | recursos=26 | incorporados=28 | ausentes=0
+2026-12-14 14:36:11,329 | INFO | Finalizado: criados=1 ignorados=0 erros=0 incorporados=28
